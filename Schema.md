@@ -29,3 +29,16 @@
 | `updated_at`  | datetime  | not null                       |
 - index on `author_id`
 - foreign key `author_id` refers to primary key `user_id`
+
+## `comments`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `body`       | text      | not null                       |
+| `author_id`  | integer   | not null, indexed, foreign key |
+| `post_id`    | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+- index on `author_id` and `post_id` 
+- foreign key `author_id` refers to primary key `id` in `users` table
+- foreign key `post_id` refers to primary key `id` in `posts` table
