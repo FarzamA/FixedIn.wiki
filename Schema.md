@@ -13,3 +13,7 @@
 | password_digest | string    | not null                      |
 | created_at      | datetime  | not null                      |
 | updated_at      | datetime  | not null                      |
+- index on email
+- index on session_token 
+- index on first_name 
+- index on last_name
