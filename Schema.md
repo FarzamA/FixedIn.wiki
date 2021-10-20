@@ -54,3 +54,15 @@
 - foreign keys `connector_id` and `connectee_id` refer to `id` in `users` table
 - index on `connector_id` 
 - index on `connectee_id`
+
+## `likes` 
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `liker_id`   | integer   | not null, indexed, foreign key |
+| `liked_id`   | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+- foreign key `liker_id` refers to `id` in `users` table
+- foreign key `liked_id` refers to `id` in `posts` table
+- index on `liker_id` and `liked_id` 
