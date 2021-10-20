@@ -42,3 +42,15 @@
 - index on `author_id` and `post_id` 
 - foreign key `author_id` refers to primary key `id` in `users` table
 - foreign key `post_id` refers to primary key `id` in `posts` table
+
+## `connections` 
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `connector_id` | integer   | not null, indexed, foreign key |
+| `connectee_id` | integer   | not null, indexed, foreign key |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null                       |
+- foreign keys `connector_id` and `connectee_id` refer to `id` in `users` table
+- index on `connector_id` 
+- index on `connectee_id`
