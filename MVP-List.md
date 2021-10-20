@@ -12,14 +12,14 @@ FixedIn, a LinkedIn clone, is a social media platform that is used mostly for pr
 ### 4. Home and Jobs Feed (2 Days)
  - A feed where users can see posts, likes and comments of connected users
  - Redirected to home page upon sign in
-### 5. Connections (2 Day)
- - Users can view a list of all other users they are connected with 
- - Logged in users can connect/disconnect with other users from this list page
- - User connections count
-### 6. Posts and Comments (2 Days)
+### 5. Posts and Comments (2 Days)
  - Logged in users can create posts and comments on posts
  - Posts have a comment counter
  - Logged in users can edit or delete their comments or posts
+### 6. Connections (1 Day)
+ - Users can view a list of all other users they are connected with 
+ - Logged in users can connect/disconnect with other users from this list page
+ - User connections count
 ### 7. Production README (0.5 Days)
 ## Bonus
 ### Search
