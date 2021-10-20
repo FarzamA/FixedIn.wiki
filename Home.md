@@ -1,6 +1,6 @@
 Welcome to the FixedIn wiki!
 # FixedIn Design Documents
-[FixedIn Live](soon! :))
+[FixedIn Live]()
 - [MVP List](https://github.com/FarzamA/FixedIn/wiki/MVP-List)
 - Schema
 - Sample State
