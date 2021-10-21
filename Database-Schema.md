@@ -27,7 +27,7 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 - index on `author_id`
-- foreign key `author_id` refers to primary key `user_id`
+- foreign key `author_id` refers to primary key `id` in `users` table
 
 ## `comments`
 | column name  | data type | details                        |
