@@ -7,7 +7,7 @@
 | `first_name`      | string    | not null, indexed             |
 | `last_name`       | string    | not null, indexed             |
 | `about`           | text      |                               |
-| `education`       | text      |                               |
+| `location`        | text      |                               |
 | `work`            | text      |                               |
 | `session_token`   | string    | not null, indexed             |
 | `password_digest` | string    | not null                      |
