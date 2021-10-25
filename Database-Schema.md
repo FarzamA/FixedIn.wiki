@@ -44,7 +44,7 @@
 | `field`       | string    |                       |
 | `start_year`  | integer   |                       |
 | `end_year`    | integer   |                       |
-| `grade`       | string    |                       |
+| `gpa`         | integer   |                       |
 | `activities`  | text      |                       |
 | `description` | text      |                       |
 | `created_at`  | datetime  | not null              |
