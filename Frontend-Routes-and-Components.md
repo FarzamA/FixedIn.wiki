@@ -2,7 +2,7 @@
 * `Root`
     * `App`
 # Routes
-## Not Logged In
+### Not Logged In
 * `/`
     * `Splash`
 * `/login`
@@ -14,6 +14,6 @@
         * `/signup/location` 
         * `/signup/job` 
 
-## Logged In
+### Logged In
 
 
