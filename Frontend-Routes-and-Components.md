@@ -1,4 +1,5 @@
 * `Root`
- - `App`
-  * `Header`
-   - `LeftNavBar`
+    * `App`
+        * `Header`
+            * `LeftNavBar`
+                * `SearchBar`
