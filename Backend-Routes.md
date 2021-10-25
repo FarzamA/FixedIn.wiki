@@ -1,7 +1,6 @@
-# Backend Routes
-## HTML 
+# HTML 
 * `GET /` `StaticPagesController#root`
-## API Endpoints
+# API Endpoints
 ### `users`
 * `GET /api/users/:id` - Fetch user information for profile page, post, or comment
 * `POST /api/users` - Create a new user after signup
