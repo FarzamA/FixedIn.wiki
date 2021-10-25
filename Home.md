@@ -5,5 +5,5 @@ Welcome to the FixedIn wiki!
 - [Database Schema](https://github.com/FarzamA/FixedIn/wiki/Database-Schema)
 - [Sample State](https://github.com/FarzamA/FixedIn/wiki/Sample-State)
 - [Frontend Routes and Components](https://github.com/FarzamA/FixedIn/wiki/Frontend-Routes-and-Components)
-- [Backend Routes]()
+- [Backend Routes](https://github.com/FarzamA/FixedIn/wiki/Backend-Routes)
 
