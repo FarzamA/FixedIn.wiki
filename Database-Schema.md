@@ -18,6 +18,39 @@
 - index on `first_name` 
 - index on `last_name`
 
+## `experience`
+| columnname    | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `user_id`     | integer   | not null, foreign key |
+| `title`       | string    | not null              |
+| `company`     | string    | not null              |
+| `location`    | string    |                       |
+| `start_date`  | datetime  |                       |
+| `end_date`    | datetime  |                       |
+| `industry`    | string    |                       |
+| `description` | text      |                       |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
+- foreign key `user_id` refers to `id` in `users` table
+
+## `education`
+| columnname    | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `user_id`     | integer   | not null, foreign key |
+| `school`      | string    | not null              |
+| `degree`      | string    |                       |
+| `field`       | string    |                       |
+| `start_year`  | integer   |                       |
+| `end_year`    | integer   |                       |
+| `grade`       | string    |                       |
+| `activities`  | text      |                       |
+| `description` | text      |                       |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
+- foreign key `user_id` refers to primary key `id` in `users` table
+
 ## `posts`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
