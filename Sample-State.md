@@ -65,6 +65,55 @@
         post_id: 3,
       },
     },
+    education: {
+         20: {
+             id: 20,
+             user_id: 1,
+             school: "School of Cool", 
+             degree: "Bachelor", 
+             field: "Computer Science", 
+             start_year: "2010", 
+             end_year: "2012", 
+             gpa: 3.5,
+             activities: null,
+             description: null
+            }, 
+         23: {
+             id: 23,
+             user_id: 2,
+             school: "Le Moyne College", 
+             degree: "Bachelor", 
+             field: "Chemistry", 
+             start_year: "2014", 
+             end_year: "2018", 
+             gpa: 3.5,
+             activities: "Volleyball",
+             description: null
+            }, 
+        },
+      experience : {
+            5: {
+                user_id: 2,
+                title: "Barrista", 
+                company: "Starbucks", 
+                location: "Jacksonville, Florida",
+                start_date: "August 2014", 
+                end_date: "June 2016",
+                industry: "Food",
+                description: "I made all the drinks on the floor"
+            }, 
+            23: {
+                user_id: 1,
+                title: "Sales Representative", 
+                company: "Target", 
+                location: "Fayetteville, North Carolina",
+                start_date: "August 2017", 
+                end_date: "June 2020",
+                industry: "Sales",
+                description: null
+            }, 
+     },
+          
     connections: {
       1: {
         id: 1,
