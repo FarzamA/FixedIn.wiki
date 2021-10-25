@@ -50,10 +50,10 @@
         * `ConnectionsIndex`
             * `Connection` 
 ### Modals 
-* editProfile
-* addExperience
-* addEdu
-* createPost
+* Edit Profile
+* Add Experience
+* Add Education
+* Create Post
 
 
 
