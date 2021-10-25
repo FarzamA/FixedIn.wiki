@@ -1,7 +1,8 @@
-# Components
+# Routes and Components
 * `Root`
     * `App`
-# Routes
+    * `TopNav` 
+    * `Main Component`
 ### Not Logged In
 * `/`
     * `Splash`
@@ -15,5 +16,18 @@
         * `/signup/job` 
 
 ### Logged In
-
+* `/feed`
+    * `LeftNav` 
+        * `Image`
+        * `CurrentUserInfo`
+        * `Connections`
+    * `Feed`
+        * `Posts`
+            * `Comments`
+            * `Likes`
+    * `RightNav
+* `/user/:id` 
+    * `profile` and `profile components`
+* `/network`
+    *
 
