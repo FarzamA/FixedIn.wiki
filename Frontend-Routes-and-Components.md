@@ -25,9 +25,35 @@
         * `Posts`
             * `Comments`
             * `Likes`
-    * `RightNav
+    * `RightNav`
+        * `News`
 * `/user/:id` 
-    * `profile` and `profile components`
+    * `Profile`
+        * `User`
+            * `UserInfo`
+            * `ExperienceIndex`
+              * `Experience`
+            * `EducationIndex`
+              * `Education`
+            * `SuggestedConnectionsIndex`
+              * `SuggestedConnection`
 * `/network`
-    *
+    * `Network`
+        * `ConnectionsSideBar`
+            * `Connection`
+        * `RequestsIndex`
+            * `Request`
+        * `SuggestedConnectionsIndex`
+            * `SuggestedConnection`
+* `/network/connections`
+    * `Connections`
+        * `ConnectionsIndex`
+            * `Connection` 
+### Modals 
+* editProfile
+* addExperience
+* addEdu
+* createPost
+
+
 
