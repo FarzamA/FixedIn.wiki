@@ -81,7 +81,7 @@
 | `id`           | integer   | not null, primary key          |
 | `connector_id` | integer   | not null, indexed, foreign key |
 | `connectee_id` | integer   | not null, indexed, foreign key |
-| `accepted`     | boolean   | not null                       |
+| `accepted`     | boolean   | not null, default: false       |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 - foreign keys `connector_id` and `connectee_id` refer to `id` in `users` table
