@@ -54,7 +54,7 @@
         },
         2: {
           id: 2,
-          body: 'What's your favorite game?!',
+          body: 'What\'s your favorite game?!',
           author_id: 1,
           post_id: 2,
         },
