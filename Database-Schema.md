@@ -1,7 +1,7 @@
 # Postgres Database Schema
 ## `users`
-| column name     | data type | details                       |
-|-----------------|-----------|-------------------------------|
+| column name       | data type | details                       |
+|-------------------|-----------|-------------------------------|
 | `id`              | integer   | not null, unique, primary key |
 | `email`           | string    | not null, unique, indexed     |
 | `first_name`      | string    | not null, indexed             |
@@ -81,6 +81,7 @@
 | `id`           | integer   | not null, primary key          |
 | `connector_id` | integer   | not null, indexed, foreign key |
 | `connectee_id` | integer   | not null, indexed, foreign key |
+| `accepted`     | boolean   | not null                       |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 - foreign keys `connector_id` and `connectee_id` refer to `id` in `users` table
