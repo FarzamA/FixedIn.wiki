@@ -127,7 +127,7 @@
       },
       3: {
         id: 3,
-        connector_id: 1,
+        connector_id: 2,
         connectee_id: 26
       }
     },
@@ -139,7 +139,7 @@
       },
       2: {
         id: 2,
-        liker_id: 1,
+        liker_id: 2,
         liked_id: 2
       },
       3: {
