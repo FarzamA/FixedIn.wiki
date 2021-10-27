@@ -146,7 +146,6 @@
           liker_id: 1,
           liked_id: 3
         }
-      }
     },
     session: {
       currentUser: 1
