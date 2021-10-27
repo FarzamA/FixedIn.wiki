@@ -70,8 +70,8 @@
              id: 20,
              user_id: 1,
              school: "School of Cool", 
-             degree: "Bachelor", 
-             field: "Computer Science", 
+             degree: "Masters", 
+             field: "Masters of Science in Coology", 
              start_year: "2010", 
              end_year: "2012", 
              gpa: 3.5,
@@ -80,7 +80,7 @@
             }, 
          23: {
              id: 23,
-             user_id: 2,
+             user_id: 1,
              school: "Le Moyne College", 
              degree: "Bachelor", 
              field: "Chemistry", 
@@ -93,7 +93,7 @@
         },
       experience : {
             5: {
-                user_id: 2,
+                user_id: 1,
                 title: "Barrista", 
                 company: "Starbucks", 
                 location: "Jacksonville, Florida",
