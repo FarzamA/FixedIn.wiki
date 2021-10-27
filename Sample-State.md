@@ -33,17 +33,23 @@
         1: {
           id: 1,
           body: 'Getting things done is the only way to get ahead.',
-          authorId: 1
+          authorId: 1,
+          liked: true,
+          likeCount: 10
         },
         2: {
           id: 2,
           body: 'I love to make games! All day every day!',
-          authorId: 2
+          authorId: 2,
+          liked: true,
+          likeCount: 12
         },
         3: {
           id: 3,
           body: 'Music is the language of the spirit.',
-          authorId: 26
+          authorId: 26,
+          liked: false,
+          likeCount: 500
         }
       },
       comments: {
@@ -52,18 +58,24 @@
           body: "How can I get things done?",
           authorId: 1,
           postId: 1,
+          liked: false,
+          likeCount: 3
         },
         2: {
           id: 2,
           body: 'What\'s your favorite game?!',
           authorId: 1,
           postId: 2,
+          liked: true,
+          likeCount: 1
         },
         3: {
           id: 3,
           body: 'I fully agree.',
           authorId: 1,
           postId: 3,
+          liked: false,
+          likeCount: 4
         },
       },
       education: {
@@ -118,35 +130,22 @@
         1: {
           id: 1,
           connectorId: 1,
-          connecteeId: 2
+          connecteeId: 2,
+          accepted: false
         },
         2: {
           id: 2,
           connectorId: 1,
-          connecteeId: 26
+          connecteeId: 26,
+          accepted: true
         },
         3: {
           id: 3,
-          connectorId: 2,
-          connecteeId: 26
+          connectorId: 1,
+          connecteeId: 6
+          accepted: true
         }
-      },
-      likes: {
-        1: {
-          id: 1,
-          likerId: 1,
-          likedId: 3
-        },
-        2: {
-          id: 2,
-          likerId: 2,
-          likedId: 2
-        },
-        3: {
-          id: 3,
-          likerId: 1,
-          likedId: 3
-        }
+      }
     },
     session: {
       currentUser: 1
