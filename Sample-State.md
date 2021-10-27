@@ -49,7 +49,7 @@
       1: {
         id: 1,
         body: "How can I get things done?",
-        author_id: 2,
+        author_id: 1,
         post_id: 1,
       },
       2: {
@@ -61,7 +61,7 @@
       3: {
         id: 3,
         body: 'I fully agree.',
-        author_id: 2,
+        author_id: 1,
         post_id: 3,
       },
     },
@@ -122,7 +122,7 @@
       },
       2: {
         id: 2,
-        connector_id: 2,
+        connector_id: 1,
         connectee_id: 26
       },
       3: {
@@ -139,12 +139,12 @@
       },
       2: {
         id: 2,
-        liker_id: 2,
+        liker_id: 1,
         liked_id: 2
       },
       3: {
         id: 3,
-        liker_id: 26,
+        liker_id: 1,
         liked_id: 3
       }
     }
