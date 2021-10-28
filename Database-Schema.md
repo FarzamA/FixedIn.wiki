@@ -43,8 +43,8 @@
 | `school`      | string    | not null              |
 | `degree`      | string    |                       |
 | `field`       | string    |                       |
-| `start_year`  | integer   |                       |
-| `end_year`    | integer   |                       |
+| `start_year`  | date      |                       |
+| `end_year`    | date      |                       |
 | `gpa`         | integer   |                       |
 | `activities`  | text      |                       |
 | `description` | text      |                       |
