@@ -27,7 +27,7 @@
 | `company`     | string    | not null                |
 | `location`    | string    |                         |
 | `current`     | boolean   | not null                |
-| `start_date`  | date      |                         |
+| `start_date`  | date      | not null                |
 | `end_date`    | date      |                         |
 | `industry`    | string    |                         |
 | `description` | text      |                         |
