@@ -26,7 +26,7 @@
 | `title`       | string    | not null                |
 | `company`     | string    | not null                |
 | `location`    | string    |                         |
-| `current`     | boolean   | not null, default: true |
+| `current`     | boolean   | not null                |
 | `start_date`  | datetime  |                         |
 | `end_date`    | datetime  |                         |
 | `industry`    | string    |                         |
