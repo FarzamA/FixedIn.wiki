@@ -49,7 +49,7 @@
           body: 'Music is the language of the spirit.',
           authorId: 26,
           liked: false,
-          likeCount: 500
+          likeCount: 5
         }
       },
       comments: {
