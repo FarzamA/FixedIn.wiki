@@ -34,21 +34,18 @@
           id: 1,
           body: 'Getting things done is the only way to get ahead.',
           authorId: 1,
-          liked: true,
           likeCount: 10
         },
         2: {
           id: 2,
           body: 'I love to make games! All day every day!',
           authorId: 2,
-          liked: true,
           likeCount: 12
         },
         3: {
           id: 3,
           body: 'Music is the language of the spirit.',
           authorId: 26,
-          liked: false,
           likeCount: 5
         }
       },
@@ -57,25 +54,19 @@
           id: 1,
           body: "How can I get things done?",
           authorId: 1,
-          postId: 1,
-          liked: false,
-          likeCount: 3
+          postId: 1
         },
         2: {
           id: 2,
           body: 'What\'s your favorite game?!',
           authorId: 1,
-          postId: 2,
-          liked: true,
-          likeCount: 1
+          postId: 2
         },
         3: {
           id: 3,
           body: 'I fully agree.',
           authorId: 1,
-          postId: 3,
-          liked: false,
-          likeCount: 4
+          postId: 3
         },
       },
       education: {
