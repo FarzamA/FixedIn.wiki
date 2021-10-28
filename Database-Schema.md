@@ -56,7 +56,7 @@
 |-------------|-----------|----------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `body`        | text      |                                |
-| `like_count`  | integer   | not null, default: 1           |
+| `like_count`  | integer   | not null                       |
 | `author_id`   | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
