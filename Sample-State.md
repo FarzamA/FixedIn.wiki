@@ -142,7 +142,7 @@
         3: {
           id: 3,
           connectorId: 1,
-          connecteeId: 6
+          connecteeId: 6,
           accepted: true
         }
       }
