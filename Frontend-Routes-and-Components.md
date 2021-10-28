@@ -27,7 +27,7 @@
             * `Likes`
     * `RightNav`
         * `News`
-* `/user/:id` 
+* `/users/:id` 
     * `Profile`
         * `User`
             * `UserInfo`
