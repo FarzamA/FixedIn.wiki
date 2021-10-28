@@ -55,7 +55,7 @@
 | column name | data type | details                          |
 |-------------|-----------|----------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `body`        | text      |                                |
+| `body`        | text      | not null                       |
 | `like_count`  | integer   | not null                       |
 | `author_id`   | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
