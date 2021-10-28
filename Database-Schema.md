@@ -1,18 +1,18 @@
 # Postgres Database Schema
 ## `users`
-| column name       | data type | details                       |
-|-------------------|-----------|-------------------------------|
-| `id`              | integer   | not null, unique, primary key |
-| `email`           | string    | not null, unique, indexed     |
-| `first_name`      | string    | not null, indexed             |
-| `last_name`       | string    | not null, indexed             |
-| `headline`        | string    | not null                      |
-| `location`        | string    | not null                      |
-| `industry`        | string    | not null                      |
-| `session_token`   | string    | not null, indexed             |
-| `password_digest` | string    | not null                      |
-| `created_at`      | datetime  | not null                      |
-| `updated_at`      | datetime  | not null                      |
+| column name       | data type | details                         |
+|-------------------|-----------|---------------------------------|
+| `id`              | integer   | not null, unique, primary key   | 
+| `email`           | string    | not null, unique, indexed       |
+| `first_name`      | string    | not null, indexed               |
+| `last_name`       | string    | not null, indexed               |
+| `headline`        | string    | not null                        |
+| `location`        | string    | not null                        |
+| `industry`        | string    | not null                        |
+| `session_token`   | string    | not null, indexed, unique       |
+| `password_digest` | string    | not null                        |
+| `created_at`      | datetime  | not null                        |
+| `updated_at`      | datetime  | not null                        |
 - index on `email`
 - index on `session_token` 
 - index on `first_name` 
