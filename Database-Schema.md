@@ -52,10 +52,11 @@
 - foreign key `user_id` refers to primary key `id` in `users` table
 
 ## `posts`
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
+| column name | data type | details                          |
+|-------------|-----------|----------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `body`        | text      |                                |
+| `like_count`  | integer   | not null, default: 1           |
 | `author_id`   | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
