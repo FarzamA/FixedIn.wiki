@@ -18,7 +18,7 @@
 - index on `first_name` 
 - index on `last_name`
 
-## `experience`
+## `experiences`
 | columnname    | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
@@ -34,7 +34,7 @@
 | `updated_at`  | datetime  | not null              |
 - foreign key `user_id` refers to `id` in `users` table
 
-## `education`
+## `educations`
 | columnname    | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
