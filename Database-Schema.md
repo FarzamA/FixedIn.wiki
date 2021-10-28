@@ -6,9 +6,9 @@
 | `email`           | string    | not null, unique, indexed     |
 | `first_name`      | string    | not null, indexed             |
 | `last_name`       | string    | not null, indexed             |
-| `headline`        | text      |                               |
-| `location`        | text      |                               |
-| `industry`        | text      |                               |
+| `headline`        | text      | not null                      |
+| `location`        | text      | not null                      |
+| `industry`        | text      | not null                      |
 | `session_token`   | string    | not null, indexed             |
 | `password_digest` | string    | not null                      |
 | `created_at`      | datetime  | not null                      |
