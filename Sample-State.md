@@ -54,19 +54,48 @@
           id: 1,
           body: "How can I get things done?",
           authorId: 1,
-          postId: 1
+          postId: 1,
+          likeCount: 12
         },
         2: {
           id: 2,
           body: 'What\'s your favorite game?!',
           authorId: 1,
-          postId: 2
+          postId: 2,
+          likeCount: 12
         },
         3: {
           id: 3,
           body: 'I fully agree.',
           authorId: 1,
-          postId: 3
+          postId: 3,
+          likeCount: 12
+        },
+      },
+      likes: {
+        1: {
+            id: 1,
+            likerId: 1,
+            likeableId: 1,
+            type: "post"
+        },
+        2: {
+            id: 2,
+            likerId: 1,
+            likeableId: 2,
+            type: "post"
+        },
+        3: {
+            id: 3,
+            likerId: 1,
+            likeableId: 2,
+            type: "comment"
+        },
+        4: {
+            id: 4,
+            likerId: 1,
+            likeableId: 3,
+            type: "comment"
         },
       },
       education: {
