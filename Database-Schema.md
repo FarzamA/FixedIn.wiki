@@ -58,7 +58,7 @@
 | `id`          | integer   | not null, primary key          |
 | `body`        | text      | not null                       |
 | `like_count`  | integer   | not null                       |
-| `author_id`   | integer   | not null, indexed, foreign key |
+| `user_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 - index on `author_id`
@@ -69,7 +69,7 @@
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
 | `body`       | text      | not null                       |
-| `author_id`  | integer   | not null, indexed, foreign key |
+| `user_id`    | integer   | not null, indexed, foreign key |
 | `post_id`    | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
@@ -94,8 +94,10 @@
 | column name     | data type  | details                        |
 |-----------------|------------|--------------------------------|
 | `id`            | integer    | not null, primary key          |
+| `user_id`       | integer    | not null, indexed, foreign key |
 | `likeable`      | integer    | not null, polymorphic          |
 | `created_at`    | datetime   | not null                       |
 | `updated_at`    | datetime   | not null                       |
 - `likeable` references either `comments` or `posts`
 through a polymorphic association
+- foreign key `user_id` references `id` in the `users` table
