@@ -95,7 +95,7 @@
 |-----------------|------------|--------------------------------|
 | `id`            | integer    | not null, primary key          |
 | `user_id`       | integer    | not null, indexed, foreign key |
-| `likeable`      | reference  | not null, polymorphic          |
+| `likeable`      | reference  | not null, polymorphic: true    |
 | `created_at`    | datetime   | not null                       |
 | `updated_at`    | datetime   | not null                       |
 - `likeable` references either `comments` or `posts`
