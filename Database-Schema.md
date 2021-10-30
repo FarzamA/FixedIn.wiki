@@ -71,6 +71,7 @@
 | `body`       | text      | not null                       |
 | `user_id`    | integer   | not null, indexed, foreign key |
 | `post_id`    | integer   | not null, indexed, foreign key |
+| `like_count` | integer   | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 - index on `author_id` and `post_id` 
