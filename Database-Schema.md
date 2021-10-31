@@ -19,20 +19,20 @@
 - index on `last_name`
 
 ## `experiences`
-| columnname    | data type | details                 |
-|---------------|-----------|-------------------------|
-| `id`          | integer   | not null, primary key   |
-| `user_id`     | integer   | not null, foreign key   |
-| `title`       | string    | not null                |
-| `company`     | string    | not null                |
-| `location`    | string    |                         |
-| `current`     | boolean   | not null                |
-| `start_date`  | date      | not null                |
-| `end_date`    | date      |                         |
-| `industry`    | string    |                         |
-| `description` | text      |                         |
-| `created_at`  | datetime  | not null                |
-| `updated_at`  | datetime  | not null                |
+| columnname      | data type | details                 |
+|-----------------|-----------|-------------------------|
+| `id`            | integer   | not null, primary key   |
+| `user_id`       | integer   | not null, foreign key   |
+| `title`         | string    | not null                |
+| `company`       | string    | not null                |
+| `location`      | string    |                         |
+| `employmt_type` | string    |                         |
+| `start_date`    | date      | not null                |
+| `end_date`      | date      |                         |
+| `industry`      | string    |                         |
+| `description`   | text      |                         |
+| `created_at`    | datetime  | not null                |
+| `updated_at`    | datetime  | not null                |
 - foreign key `user_id` refers to `id` in `users` table
 
 ## `educations`
