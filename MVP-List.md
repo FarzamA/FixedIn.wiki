@@ -6,7 +6,7 @@ FixedIn, a LinkedIn clone, is a social media platform that is used mostly for pr
  - Users can use a demo login to try the site
  - Error messages for invalid logins
  - Only logged in users can use specific features like connecting, posting and commenting
-### 3. Profile (11/01/2021, 2 Days)
+### 3. Profile (11/04/2021, 2 Days)
  - Logged in users can upload photos for their profile picture 
  - Logged in users can create and edit their profile (experience, education, etc..)
 ### 4. Home and Jobs Feed (11/03/2021, 2 Days)
